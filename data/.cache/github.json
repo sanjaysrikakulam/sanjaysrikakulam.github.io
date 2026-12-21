@@ -4,7 +4,7 @@
       "galaxyproject": 39,
       "usegalaxy-eu": 360
     },
-    "total": 458
+    "total": 463
   },
   "repos": {
     "deNBI/service-registry": {
@@ -52,7 +52,7 @@
     "usegalaxy-eu/infrastructure-playbook": {
       "forks": 115,
       "language": "Jinja",
-      "pushed_at": "2026-12-14T14:21:23Z",
+      "pushed_at": "2026-12-21T06:12:07Z",
       "stars": 25,
       "url": "https://github.com/usegalaxy-eu/infrastructure-playbook"
     },
